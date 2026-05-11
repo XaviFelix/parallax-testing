@@ -1,0 +1,58 @@
+/*
+- Use flex and then the flex-direction property to make the divs stack on top of each other 
+
+- example code: 
+.parent {
+  display: flex;
+  flex-direction: column;   Stacks divs vertically 
+  align-items: center;      Centers divs horizontally 
+  justify-content: center;  Centers the whole stack vertically 
+  min-height: 100vh;        Full viewport height 
+  gap: 15px;                Optional: Adds space between the divs 
+}
+
+*/
+
+.motherboard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* change the sizing in photoshop */
+
+.board {
+    width: 920px;
+    height: 920px;
+    background-image: url(./assets/board.png);
+    background-repeat: no-repeat;
+}
+
+.cpu {
+    width: 200px;
+    height: 200px;
+    background-image: url(./assets/cpu.png);
+    background-size: 200px 200px;
+    background-repeat: no-repeat;
+    margin-top: 450px;
+    margin-left: 120px;
+}
+
+.gpu {
+    width: 1000px;
+    height: 600px;
+    background-image: url(./assets/gpu_to_fit.png);
+    background-repeat: no-repeat;
+    margin-top: 160px;
+    margin-left: 110px;
+
+}
+
+.spacer {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
